@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated outputs (re-created by the scripts/notebooks)
+figures/
+*.pkl
+*.npy
+*.png
+*.jpeg
+*.jpg
+illustrating_example/results/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
